@@ -88,7 +88,7 @@ function clearErrors() {
 
 // regular expressions
 var nameRegex = /^[A-Za-z ]{3,40}$/;
-var rollRegex = /^[A-Za-z0-9]{5,15}$/;
+var rollRegex = /^[A-Za-z0-9]{1,16}$/;
 var emailRegex = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i;
 var phoneRegex = /^[6-9][0-9]{9}$/;
 
